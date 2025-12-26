@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base styles */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Frosted Glass Theme Components ===== */
+
+/* Page Header */
+.page-header {
+  @apply flex items-start justify-between mb-6;
+}
+
+.page-title {
+  @apply text-2xl font-bold text-white tracking-wide;
+}
+
+.page-subtitle {
+  @apply text-gray-400 text-sm mt-1;
+}
+
+/* Pills & Badges */
+.pill {
+  @apply inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-lg border border-white/10 text-gray-300 text-sm;
+}
+
+.pill-dot {
+  @apply w-2 h-2 rounded-full bg-emerald-400;
+}
+
+.badge {
+  @apply px-3 py-1 rounded-full bg-white/10 text-gray-300 text-xs font-medium;
+}
+
+/* Cards */
+.card {
+  @apply p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.card-grid {
+  @apply grid grid-cols-1 lg:grid-cols-2 gap-6;
+}
+
+.card-header {
+  @apply flex items-start justify-between mb-4;
+}
+
+.card-title {
+  @apply text-lg font-semibold text-white;
+}
+
+.card-subtitle {
+  @apply text-gray-400 text-sm mt-1;
+}
+
+/* Buttons */
+.btn {
+  @apply px-4 py-2 rounded-xl font-medium transition disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-primary {
+  @apply bg-white text-gray-900 hover:bg-gray-100;
+}
+
+.btn-ghost {
+  @apply bg-white/10 text-white hover:bg-white/20 border border-white/10;
+}
+
+.btn-icon {
+  @apply w-8 h-8 rounded-lg bg-white/10 text-white hover:bg-white/20 flex items-center justify-center text-xs;
+}
+
+/* Chips / Filter Buttons */
+.chip-group {
+  @apply flex flex-wrap gap-2;
+}
+
+.chip {
+  @apply px-3 py-1.5 rounded-full text-sm font-medium bg-white/5 text-gray-400 border border-white/10 hover:bg-white/10 hover:text-white transition;
+}
+
+.chip.active {
+  @apply bg-white/20 text-white border-white/20;
+}
+
+/* Form Elements */
+.input,
+.select,
+.textarea {
+  @apply w-full px-4 py-3 rounded-xl bg-white/10 border border-white/10 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-300/50 focus:bg-white/15 transition;
+}
+
+.textarea {
+  @apply min-h-[100px] resize-y;
+}
+
+.field-label {
+  @apply text-sm font-medium text-gray-300 mb-2 block;
+}
+
+.field-row {
+  @apply grid grid-cols-1 md:grid-cols-2 gap-4 mb-4;
+}
+
+/* Table */
+.table {
+  @apply w-full text-left;
+}
+
+.table th {
+  @apply py-3 px-4 text-xs font-semibold text-gray-400 uppercase tracking-wider border-b border-white/10;
+}
+
+.table td {
+  @apply py-3 px-4 text-sm text-white border-b border-white/5;
+}
+
+.table tbody tr:hover {
+  @apply bg-white/5;
+}
+
+/* Status Pills */
+.status-pill {
+  @apply px-2.5 py-1 rounded-full text-xs font-medium;
+}
+
+.status-new {
+  @apply bg-blue-500/20 text-blue-300;
+}
+
+.status-contacted {
+  @apply bg-amber-500/20 text-amber-300;
+}
+
+.status-converted {
+  @apply bg-emerald-500/20 text-emerald-300;
+}
+
+.status-lost {
+  @apply bg-red-500/20 text-red-300;
+}
+
+/* AI Panel */
+.ai-panel {
+  @apply p-4 rounded-xl bg-white/5 border border-white/10;
+}
+
+.ai-panel-header {
+  @apply flex items-center justify-between mb-2;
+}
+
+.ai-tag {
+  @apply px-2 py-0.5 rounded-md bg-purple-500/20 text-purple-300 text-xs font-medium;
+}
+
+.ai-output {
+  @apply text-sm text-gray-300;
+}
+
+.pill-warning {
+  @apply border-amber-500/30 bg-amber-500/5;
+}
+
+/* Analytics */
+.analytics-grid {
+  @apply grid grid-cols-1 md:grid-cols-3 gap-4 mb-6;
+}
+
+.metric-card {
+  @apply p-5 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+.metric-label {
+  @apply text-sm text-gray-400 font-medium;
+}
+
+.metric-value {
+  @apply text-3xl font-bold text-white mt-1;
+}
+
+.metric-trend {
+  @apply text-xs text-gray-500 mt-2;
+}
+
+.chart-card {
+  @apply p-6 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10;
+}
+
+/* Utility Classes */
+.muted {
+  @apply text-gray-400;
+}
+
+.error-text {
+  @apply text-red-400;
+}
+
+.flex-between {
+  @apply flex items-start justify-between;
+}
